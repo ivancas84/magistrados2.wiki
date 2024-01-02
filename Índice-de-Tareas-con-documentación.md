@@ -1,1 +1,1 @@
-Welcome to the magistrados2 wiki!
+[Entidad codigo: Crear nueva entidad para diferenciar los códigos de departamentos](https://github.com/ivancas84/magistrados2/issues/27)
